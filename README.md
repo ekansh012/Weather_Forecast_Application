@@ -33,7 +33,7 @@ pytz
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/yourusername/weather-forecast-app.git
+git clone https://github.com/yourusername/Weather_Forecast_Application.git
 cd weather-forecast-app
 ```
 
